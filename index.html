@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dash OS // Ananiya Biruk</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Noise Texture Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Top Bar & Command Palette -->
+    <header class="top-bar">
+        <div class="top-bar-left">
+            <span class="dir">~/portfolio/<span id="current-section">root</span></span>
+        </div>
+        <div class="top-bar-right">
+            <button class="cmd-trigger magnetic" id="cmd-trigger">
+                <span class="cmd-icon">⌘</span> Search / Navigate
+            </button>
+            <span class="status-indicator">● DASH AI: ONLINE</span>
+        </div>
+    </header>
+
+    <div class="cmd-palette-overlay" id="cmd-overlay">
+        <div class="cmd-palette">
+            <div class="cmd-input-wrap">
+                <span class="cmd-prompt">></span>
+                <input type="text" id="cmd-input" placeholder="Type a command or search..." autocomplete="off">
+            </div>
+            <ul class="cmd-results" id="cmd-results">
+                <li data-target="#about" class="magnetic">cd ~/about <span class="cmd-desc">System Profile</span></li>
+                <li data-target="#skills" class="magnetic">cd ~/skills <span class="cmd-desc">Core Dependencies</span></li>
+                <li data-target="#projects" class="magnetic">cd ~/projects <span class="cmd-desc">Active Directories</span></li>
+                <li data-target="#education" class="magnetic">cd ~/education <span class="cmd-desc">System Logs</span></li>
+                <li data-target="#contact" class="magnetic">cd ~/contact <span class="cmd-desc">Open Port</span></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero / Boot Sequence -->
+        <section id="hero" class="section-hero">
+            <div class="boot-sequence" id="boot-sequence">
+                <div class="boot-line" id="boot-1">> Initializing Dash OS...</div>
+                <div class="boot-line" id="boot-2">> Loading core modules... <span class="ok">[OK]</span></div>
+                <div class="boot-line" id="boot-3">> Establishing secure connection... <span class="ok">[OK]</span></div>
+                <div class="boot-line" id="boot-4">> Welcome, <span class="highlight-blue">Ananiya Biruk</span>.</div>
+            </div>
+            
+            <div class="hero-content reveal">
+                <h1 class="hero-title">Ananiya Biruk</h1>
+                <h2 class="hero-subtitle">Software Engineer & AI Architect</h2>
+                <p class="hero-desc">Building intelligent systems, secure architectures, and the next generation of mobile AI.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary magnetic">VIEW_SOURCE_CODE</a>
+                    <a href="#contact" class="btn-secondary magnetic">ESTABLISH_CONTACT</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / System Profile -->
+        <section id="about" class="section">
+            <h2 class="section-header reveal">SYSTEM_PROFILE <span class="blink">_</span></h2>
+            <div class="about-grid">
+                <div class="identity-card reveal">
+                    <div class="avatar-container">
+                        <img src="profile.png" alt="Portrait" class="avatar-img">
+                        <div class="avatar-scan-line"></div>
+                    </div>
+                    <h3>Ananiya Biruk</h3>
+                    <p class="role">Software Engineer</p>
+                    <div class="status-bar">
+                        <span class="status-dot"></span> Available for work
+                    </div>
+                </div>
+                <div class="bio-terminal reveal">
+                    <p><span class="tag">[STATUS]</span> Software Engineering Student @ Addis Ababa University.</p>
+                    <p><span class="tag">[DIRECTIVE]</span> Building intuitive AI systems and secure architectures.</p>
+                    <p><span class="tag">[CURRENT_FOCUS]</span> Developing <span class="highlight-violet">Dash 2.0</span>, a Friday-inspired mobile AI assistant.</p>
+                    <p><span class="tag">[PHILOSOPHY]</span> Clean code, scalable architecture, exceptional UX.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills / Core Dependencies -->
+        <section id="skills" class="section">
+            <h2 class="section-header reveal">CORE_DEPENDENCIES <span class="blink">_</span></h2>
+            <div class="skills-grid">
+                <div class="skill-block reveal">
+                    <h3>LANGUAGES</h3>
+                    <ul>
+                        <li>Python</li><li>JavaScript</li><li>Java</li><li>C++</li><li>SQL</li>
+                    </ul>
+                </div>
+                <div class="skill-block reveal">
+                    <h3>FRAMEWORKS</h3>
+                    <ul>
+                        <li>React / Next.js</li><li>Node.js</li><li>Android / Kotlin</li><li>Docker</li>
+                    </ul>
+                </div>
+                <div class="skill-block reveal">
+                    <h3>AI & SYSTEMS</h3>
+                    <ul>
+                        <li>Machine Learning</li><li>NLP / LLMs</li><li>REST APIs</li><li>System Design</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects / Active Directories -->
+        <section id="projects" class="section">
+            <h2 class="section-header reveal">ACTIVE_DIRECTORIES <span class="blink">_</span></h2>
+            <!-- The JavaScript will inject the projects here -->
+            <div class="projects-bento" id="projects-container"></div>
+        </section>
+
+        <!-- Education / System Logs -->
+        <section id="education" class="section">
+            <h2 class="section-header reveal">SYSTEM_LOGS <span class="blink">_</span></h2>
+            <div class="logs-container">
+                <div class="log-entry reveal">
+                    <span class="log-date">[2026 - PRESENT]</span>
+                    <span class="log-level info">[INFO]</span>
+                    <span class="log-msg">Addis Ababa University - BSc Electrical and Computer Engineering</span>
+                </div>
+                <div class="log-entry reveal">
+                    <span class="log-date">[2025]</span>
+                    <span class="log-level info">[INFO]</span>
+                    <span class="log-msg">High School Diploma - Maria Rubatto's Catholic School</span>
+                </div>
+                <div class="log-entry reveal">
+                    <span class="log-date">[2025]</span>
+                    <span class="log-level success">[SUCCESS]</span>
+                    <span class="log-msg">Initialized core programming foundations.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Open Port -->
+        <section id="contact" class="section">
+            <h2 class="section-header reveal">OPEN_PORT <span class="blink">_</span></h2>
+            <div class="contact-terminal reveal">
+                <p class="terminal-text">> Awaiting input...</p>
+                <p class="terminal-text">> Connection established. Ready to receive data.</p>
+                <div class="contact-commands">
+                    <a href="mailto:lucarif19@gmail.com" class="btn-command magnetic">SEND_EMAIL</a>
+                    <a href="https://github.com/lucarif19-create" target="_blank" class="btn-command magnetic">OPEN_GITHUB</a>
+                    <a href="https://linkedin.com/in/ananiya-biruk-b532a5455" target="_blank" class="btn-command magnetic">CONNECT_LINKEDIN</a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Dash OS v1.0.0 // Built by [Your Name] // All systems nominal.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

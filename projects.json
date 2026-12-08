@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Echo-Vault",
+    "filename": "echo_vault.exe",
+    "tag": "AI / Telegram Game",
+    "description": "An AI-powered Telegram social deduction and mystery game where players investigate fictional cases, examine private evidence, interrogate AI witnesses, vote on accusations, and earn XP, achievements, and ranks.",
+    "tech": ["Python", "Telegram Bot API", "Supabase", "Google AI Studio API"],
+    "link": "https://github.com/lucarif19-create/Echo-Vault",
+    "featured": false
+  },
+  {
+    "title": "Dash 2.0",
+    "filename": "dash_core.sys",
+    "tag": "AI / Android Voice Assistant",
+    "description": "A Python-based Android voice assistant built with Termux and Termux:API. Supports speech recognition, text-to-speech, web lookups, battery diagnostics, flashlight and camera controls, GPS access, notifications, and application launching.",
+    "tech": ["Python", "Termux", "Termux:API", "Google Speech Recognition", "Android TTS"],
+    "link": "YOUR_DASH_GITHUB_URL",
+    "featured": true
+  },
+  {
+    "title": "ModernTodos",
+    "filename": "modern_todos.html",
+    "tag": "Web Development / Productivity",
+    "description": "A mobile-friendly task management web application designed to help users organize and manage daily tasks through a clean, simple, and responsive interface.",
+    "tech": ["HTML5", "CSS3", "JavaScript", "Responsive Web Design"],
+    "link": "YOUR_MODERNTODOS_GITHUB_URL",
+    "featured": false
+  }
+]
