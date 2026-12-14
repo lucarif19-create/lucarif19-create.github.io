@@ -163,12 +163,29 @@ document.addEventListener('DOMContentLoaded', () => {
             const response = await fetch('projects.json');
             const projects = await response.json();
             const container = document.getElementById('projects-container');
-            
+
             let html = '';
             projects.forEach(project => {
                 const featuredClass = project.featured ? 'featured' : '';
                 const statusHtml = project.featured ? '<span class="window-status">● ACTIVE</span>' : '';
-                
+
+                // --- Build action buttons ---
+                let actionsHtml = '';
+
+                // Source / GitHub button (always shown if a link exists)
+                if (project.link) {
+                    actionsHtml += `<a href="${project.link}" target="_blank" rel="noopener" class="btn-view magnetic">VIEW_SOURCE</a>`;
+                }
+
+                // Demo button — render ONLY if url OR text is present (both null = hidden)
+                const demoUrl = project.demoUrl || null;
+                const demoText = project.demoText || null;
+                if (demoUrl || demoText) {
+                    const href = demoUrl || '#';
+                    const label = demoText || 'VIEW_DEMO';
+                    actionsHtml += `<a href="${href}" target="_blank" rel="noopener" class="btn-demo magnetic">${label}</a>`;
+                }
+
                 html += `
                     <div class="os-window ${featuredClass} reveal">
                         <div class="window-header">
@@ -187,22 +204,23 @@ document.addEventListener('DOMContentLoaded', () => {
                             <div class="tech-stack">
                                 ${project.tech.map(t => `<span>${t}</span>`).join('')}
                             </div>
-                            <a href="${project.link}" class="btn-view magnetic">EXECUTE_VIEW</a>
+                            <div class="project-actions">${actionsHtml}</div>
                         </div>
                     </div>
                 `;
             });
-            
+
             container.innerHTML = html;
-            
-            // Re-attach interactions to the newly created elements
+
+            // Re-attach interactions to the freshly injected nodes
             attachCursorEffects();
             attachMagnetics();
             initScrollReveal();
-            
+
         } catch (error) {
             console.error('Failed to load projects:', error);
-            document.getElementById('projects-container').innerHTML = '<p style="color:red; font-family: var(--font-mono);">Error: Failed to fetch projects.json</p>';
+            document.getElementById('projects-container').innerHTML =
+                '<p style="color:red; font-family: var(--font-mono);">Error: Failed to fetch projects.json</p>';
         }
     }
 

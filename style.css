@@ -318,6 +318,34 @@ main { padding-top: 60px; }
 .reveal { opacity: 0; transform: translateY(30px); filter: blur(5px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
 .reveal.visible { opacity: 1; transform: translateY(0); filter: blur(0); }
 
+/* --- Project action buttons --- */
+.project-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+/* Remove the old single-button top margin since the wrapper handles spacing */
+.btn-view { margin-top: 0; }
+
+/* Demo button: violet variant so it reads as "live app" vs blue "source" */
+.btn-demo {
+    border: 1px solid var(--accent-violet);
+    color: var(--accent-violet);
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.3s;
+    will-change: transform;
+}
+.btn-demo:hover {
+    background: rgba(124, 77, 255, 0.1);
+    box-shadow: 0 0 15px rgba(124, 77, 255, 0.25);
+}
+
 /* --- Responsive --- */
 @media (max-width: 900px) {
     .projects-bento { grid-template-columns: 1fr; }
