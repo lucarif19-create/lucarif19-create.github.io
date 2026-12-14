@@ -31,5 +31,16 @@
     "demoUrl": "https://moderntodos.netlify.app",
     "demoText": "",
     "featured": false
+  },
+  {
+    "title": "Location Sharing Feature",
+    "filename": "location-sharing.sys",
+    "tag": "Web Development / Interactive Maps",
+    "description": "A responsive location-sharing application that uses browser geolocation to detect user coordinates, display locations on an interactive map, and generate shareable location links. Includes permission handling, reverse geocoding, location markers, and mobile-friendly controls.",
+    "tech": ["HTML5", "CSS3", "JavaScript", "Geolocation API", "Leaflet.js", "OpenStreetMap", "Nominatim API"],
+    "link": "https://github.com/lucarif19-create/Location-sharing-feature",
+    "demoUrl": "https://location-sharing-feature.netlify.app/",
+    "demoText": "",
+    "featured": false
   }
 ]
